@@ -82,8 +82,13 @@
       "Read(//c/Program Files/**)",
       "Read(//c/Program Files \\(x86\\)/**)",
       "Bash(git remote *)",
+      "Bash(git commit *)",
+      "Bash(git push *)",
+      "Bash(git pull *)",
       "Bash(git stash *)",
-      "mcp__mcpServers__move_file"
+      "Bash(mvn spring-boot:run -pl bootstrap -DskipTests)",
+      "Bash(where mvn *)",
+      "Bash(./mvnw spring-boot:run -pl bootstrap -DskipTests)"
     ]
   }
 }
