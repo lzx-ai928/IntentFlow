@@ -43,6 +43,48 @@
 | `IngestionNode` | 节点接口（getNodeType + execute） |
 | `ConditionEvaluator` | 条件评估器（SpEL / all / any / 字段比较） |
 
+### 关键源码
+
+```java
+// IngestionNode 节点接口
+public interface IngestionNode {
+    String getNodeType();
+    NodeResult execute(IngestionContext context, NodeConfig config);
+}
+
+// IngestionEngine 自动发现所有节点，按 nodeType 建 Map
+this.nodeMap = nodes.stream()
+        .collect(Collectors.toMap(IngestionNode::getNodeType, n -> n));
+
+// 引擎执行核心逻辑：找起始节点，沿 nextNodeId 链式执行
+NodeConfig current = findStartNode(definition.getNodes());
+while (current != null) {
+    IngestionNode node = nodeMap.get(current.getNodeType());
+    if (shouldSkip(current, context)) { // 条件跳过
+        current = findNext(current.getNextNodeId(), definition.getNodes());
+        continue;
+    }
+    NodeResult result = node.execute(context, current);
+    if (!result.isSuccess()) break;  // 失败中断
+    current = findNext(current.getNextNodeId(), definition.getNodes());
+}
+
+// ChunkerNode — 节点实现示例
+@Component
+public class ChunkerNode implements IngestionNode {
+    public String getNodeType() {
+        return IngestionNodeType.CHUNKER.getValue();
+    }
+    public NodeResult execute(IngestionContext context, NodeConfig config) {
+        // 从 context 读输入 → 处理 → 写回 context
+        String text = context.getEnhancedText() != null ? context.getEnhancedText() : context.getRawText();
+        List<VectorChunk> chunks = chunker.chunk(text, chunkConfig);
+        context.setChunks(chunks);
+        return NodeResult.ok("已分块 " + chunks.size() + " 段");
+    }
+}
+```
+
 ## 为什么这么做（设计动机）
 
 ### 为什么用 Pipeline 而不是硬编码？

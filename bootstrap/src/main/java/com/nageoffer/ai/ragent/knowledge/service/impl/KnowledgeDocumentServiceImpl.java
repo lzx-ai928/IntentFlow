@@ -91,6 +91,10 @@ import java.util.List;
 import java.util.Map;
 import java.util.Set;
 
+/**
+ * 知识库文档服务实现
+ * 核心职责：文档上传登记、触发入库处理（Chunk/Pipeline 两种模式）、文档 CRUD、启用/禁用
+ */
 @Slf4j
 @Service
 @RequiredArgsConstructor
@@ -118,6 +122,9 @@ public class KnowledgeDocumentServiceImpl implements KnowledgeDocumentService {
     @Value("knowledge-document-chunk_topic${unique-name:}")
     private String chunkTopic;
 
+    /**
+     * 上传文档：存文件到对象存储 + 元信息入库，返回文档 ID（不触发 Pipeline）
+     */
     @Override
     public KnowledgeDocumentVO upload(String kbId, KnowledgeDocumentUploadRequest requestParam, MultipartFile file) {
         KnowledgeBaseDO kbDO = knowledgeBaseMapper.selectById(kbId);
@@ -153,6 +160,9 @@ public class KnowledgeDocumentServiceImpl implements KnowledgeDocumentService {
         return BeanUtil.toBean(documentDO, KnowledgeDocumentVO.class);
     }
 
+    /**
+     * 触发文档入库：通过 RocketMQ 事务消息异步触发，CAS 防并发重复触发
+     */
     @Override
     public void startChunk(String docId) {
         KnowledgeDocumentChunkEvent event = KnowledgeDocumentChunkEvent.builder()
@@ -185,6 +195,9 @@ public class KnowledgeDocumentServiceImpl implements KnowledgeDocumentService {
         );
     }
 
+    /**
+     * MQ 消费者调用：查找文档并执行入库任务
+     */
     @Override
     public void executeChunk(String docId) {
         KnowledgeDocumentDO documentDO = documentMapper.selectById(docId);
@@ -196,6 +209,10 @@ public class KnowledgeDocumentServiceImpl implements KnowledgeDocumentService {
         runChunkTask(documentDO);
     }
 
+    /**
+     * 入库核心调度：根据 processMode 分流到 runChunkProcess 或 runPipelineProcess，
+     * 处理完统一走 persistChunksAndVectorsAtomically 写入向量库
+     */
     private void runChunkTask(KnowledgeDocumentDO documentDO) {
         String docId = documentDO.getId();
         ProcessMode processMode = ProcessMode.normalize(documentDO.getProcessMode());
@@ -247,6 +264,9 @@ public class KnowledgeDocumentServiceImpl implements KnowledgeDocumentService {
         }
     }
 
+    /**
+     * 事务内原子持久化：先删旧数据，再批量写入 chunk 记录 + 向量，最后更新文档状态
+     */
     private int persistChunksAndVectorsAtomically(String collectionName, String docId, List<VectorChunk> chunkResults) {
         List<KnowledgeChunkCreateRequest> chunks = chunkResults.stream()
                 .map(vc -> {
@@ -292,8 +312,7 @@ public class KnowledgeDocumentServiceImpl implements KnowledgeDocumentService {
     }
 
     /**
-     * 使用分块策略处理文档，失败直接抛异常，由 runChunkTask 统一处理错误状态
-     * 4 阶段中的前 3 阶段：Extract → Chunk → Embed
+     * Chunk 模式：Extract 解析 → Chunk 分块 → Embed 向量化，不走 LLM 增强
      */
     private ChunkProcessResult runChunkProcess(KnowledgeDocumentDO documentDO) {
         ChunkingMode chunkingMode = ChunkingMode.fromValue(documentDO.getChunkStrategy());
@@ -330,7 +349,7 @@ public class KnowledgeDocumentServiceImpl implements KnowledgeDocumentService {
     }
 
     /**
-     * 使用 Pipeline 处理文档，失败直接抛异常，由 runChunkTask 统一处理错误状态
+     * Pipeline 模式：走 6 节点 Pipeline 引擎（含两层 LLM 增强），skipIndexerWrite 由外层统一写入
      */
     private List<VectorChunk> runPipelineProcess(KnowledgeDocumentDO documentDO) {
         String docId = String.valueOf(documentDO.getId());
@@ -377,6 +396,9 @@ public class KnowledgeDocumentServiceImpl implements KnowledgeDocumentService {
         return chunks;
     }
 
+    /**
+     * 供定时刷新调用：直接执行入库任务（不经过 MQ）
+     */
     public void chunkDocument(KnowledgeDocumentDO documentDO) {
         if (documentDO == null) {
             return;
@@ -586,6 +608,9 @@ public class KnowledgeDocumentServiceImpl implements KnowledgeDocumentService {
         return records;
     }
 
+    /**
+     * 启用/禁用文档：禁用时删除向量，启用时重新 embed 并写入向量库
+     */
     @Override
     public void enable(String docId, boolean enabled) {
         KnowledgeDocumentDO documentDO = documentMapper.selectById(docId);
@@ -744,6 +769,9 @@ public class KnowledgeDocumentServiceImpl implements KnowledgeDocumentService {
         }
     }
 
+    /**
+     * 解析上传来源：本地文件走对象存储上传，URL 来源走远程拉取后存储
+     */
     private StoredFileDTO resolveStoredFile(String bucketName, SourceType sourceType, String sourceLocation, MultipartFile file) {
         if (SourceType.FILE == sourceType) {
             Assert.notNull(file, () -> new ClientException("上传文件不能为空"));
