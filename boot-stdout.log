@@ -1,0 +1,534 @@
+[INFO] Scanning for projects...
+[WARNING] 
+[WARNING] Some problems were encountered while building the effective model for com.nageoffer.ai:bootstrap:jar:0.0.1-SNAPSHOT
+[WARNING] 'build.plugins.plugin.version' for org.apache.maven.plugins:maven-compiler-plugin is missing. @ com.nageoffer.ai:ragent:0.0.1-SNAPSHOT, F:\code\new-ragent\ragent\ragent\pom.xml, line 182, column 21
+[WARNING] 'build.plugins.plugin.version' for org.apache.maven.plugins:maven-surefire-plugin is missing. @ com.nageoffer.ai:ragent:0.0.1-SNAPSHOT, F:\code\new-ragent\ragent\ragent\pom.xml, line 205, column 21
+[WARNING] 
+[WARNING] Some problems were encountered while building the effective model for com.nageoffer.ai:framework:jar:0.0.1-SNAPSHOT
+[WARNING] 'build.plugins.plugin.version' for org.apache.maven.plugins:maven-compiler-plugin is missing. @ com.nageoffer.ai:ragent:0.0.1-SNAPSHOT, F:\code\new-ragent\ragent\ragent\pom.xml, line 182, column 21
+[WARNING] 'build.plugins.plugin.version' for org.apache.maven.plugins:maven-surefire-plugin is missing. @ com.nageoffer.ai:ragent:0.0.1-SNAPSHOT, F:\code\new-ragent\ragent\ragent\pom.xml, line 205, column 21
+[WARNING] 
+[WARNING] Some problems were encountered while building the effective model for com.nageoffer.ai:infra-ai:jar:0.0.1-SNAPSHOT
+[WARNING] 'build.plugins.plugin.version' for org.apache.maven.plugins:maven-compiler-plugin is missing. @ com.nageoffer.ai:ragent:0.0.1-SNAPSHOT, F:\code\new-ragent\ragent\ragent\pom.xml, line 182, column 21
+[WARNING] 'build.plugins.plugin.version' for org.apache.maven.plugins:maven-surefire-plugin is missing. @ com.nageoffer.ai:ragent:0.0.1-SNAPSHOT, F:\code\new-ragent\ragent\ragent\pom.xml, line 205, column 21
+[WARNING] 
+[WARNING] Some problems were encountered while building the effective model for com.nageoffer.ai:mcp-server:jar:0.0.1-SNAPSHOT
+[WARNING] 'build.plugins.plugin.version' for org.apache.maven.plugins:maven-compiler-plugin is missing. @ com.nageoffer.ai:ragent:0.0.1-SNAPSHOT, F:\code\new-ragent\ragent\ragent\pom.xml, line 182, column 21
+[WARNING] 'build.plugins.plugin.version' for org.apache.maven.plugins:maven-surefire-plugin is missing. @ com.nageoffer.ai:ragent:0.0.1-SNAPSHOT, F:\code\new-ragent\ragent\ragent\pom.xml, line 205, column 21
+[WARNING] 
+[WARNING] Some problems were encountered while building the effective model for com.nageoffer.ai:ragent:pom:0.0.1-SNAPSHOT
+[WARNING] 'build.plugins.plugin.version' for org.apache.maven.plugins:maven-compiler-plugin is missing. @ line 182, column 21
+[WARNING] 'build.plugins.plugin.version' for org.apache.maven.plugins:maven-surefire-plugin is missing. @ line 205, column 21
+[WARNING] 
+[WARNING] It is highly recommended to fix these problems because they threaten the stability of your build.
+[WARNING] 
+[WARNING] For this reason, future Maven versions might no longer support building such malformed projects.
+[WARNING] 
+[INFO] 
+[INFO] ---------------------< com.nageoffer.ai:bootstrap >---------------------
+[INFO] Building bootstrap 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:3.5.7:run (default-cli) > test-compile @ bootstrap >>>
+[WARNING] 1 problem was encountered while building the effective model for org.javassist:javassist:jar:3.21.0-GA during dependency collection step for project (use -X to see details)
+[INFO] 
+[INFO] --- dependency:3.7.0:properties (default) @ bootstrap ---
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ bootstrap ---
+[WARNING] Using platform encoding (GBK actually) to copy filtered resources, i.e. build is platform dependent!
+[INFO] Copying 17 resources from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ bootstrap ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- spotless:2.22.1:apply (default) @ bootstrap ---
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ bootstrap ---
+[WARNING] Using platform encoding (GBK actually) to copy filtered resources, i.e. build is platform dependent!
+[INFO] Copying 1 resource from src\test\resources to target\test-classes
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ bootstrap ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] <<< spring-boot:3.5.7:run (default-cli) < test-compile @ bootstrap <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:3.5.7:run (default-cli) @ bootstrap ---
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.7)
+
+2026-05-22T01:06:24.720+08:00  INFO 24364 --- [ragent-dingma-service] [           main] c.nageoffer.ai.ragent.RagentApplication  : Starting RagentApplication using Java 17 with PID 24364 (F:\code\new-ragent\ragent\ragent\bootstrap\target\classes started by alzx9 in F:\code\new-ragent\ragent\ragent\bootstrap)
+2026-05-22T01:06:24.723+08:00  INFO 24364 --- [ragent-dingma-service] [           main] c.nageoffer.ai.ragent.RagentApplication  : No active profile set, falling back to 1 default profile: "default"
+2026-05-22T01:06:25.614+08:00  INFO 24364 --- [ragent-dingma-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-05-22T01:06:25.616+08:00  INFO 24364 --- [ragent-dingma-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-05-22T01:06:25.696+08:00  INFO 24364 --- [ragent-dingma-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 65 ms. Found 0 Redis repository interfaces.
+2026-05-22T01:06:26.704+08:00  INFO 24364 --- [ragent-dingma-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 9090 (http)
+2026-05-22T01:06:26.724+08:00  INFO 24364 --- [ragent-dingma-service] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-22T01:06:26.724+08:00  INFO 24364 --- [ragent-dingma-service] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.48]
+2026-05-22T01:06:26.881+08:00  INFO 24364 --- [ragent-dingma-service] [           main] o.a.c.c.C.[.[localhost].[/api/ragent]    : Initializing Spring embedded WebApplicationContext
+2026-05-22T01:06:26.882+08:00  INFO 24364 --- [ragent-dingma-service] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2118 ms
+2026-05-22T01:06:26.939+08:00  INFO 24364 --- [ragent-dingma-service] [           main] org.redisson.Version                     : Redisson 4.0.0
+2026-05-22T01:06:27.469+08:00  INFO 24364 --- [ragent-dingma-service] [isson-netty-1-7] o.redisson.connection.ConnectionsHolder  : 1 connections initialized for common-redis-dev.magestack.cn/117.72.160.91:19389
+2026-05-22T01:06:29.894+08:00  INFO 24364 --- [ragent-dingma-service] [sson-netty-1-20] o.redisson.connection.ConnectionsHolder  : 24 connections initialized for common-redis-dev.magestack.cn/117.72.160.91:19389
+ _ _   |_  _ _|_. ___ _ |    _ 
+| | |\/|_)(_| | |_\  |_)||_|_\ 
+     /               |         
+                        3.5.14 
+2026-05-22T01:06:31.993+08:00  INFO 24364 --- [ragent-dingma-service] [           main] c.n.a.r.k.config.SemaphoreInitializer    : Initialized document upload semaphore: name=rag:document:upload, maxConcurrent=10
+2026-05-22T01:06:32.796+08:00  INFO 24364 --- [ragent-dingma-service] [           main] o.a.r.s.a.RocketMQAutoConfiguration      : a producer (ragent-producer-dingma_pg) init on namesrv common-rocketmq-dev.magestack.cn:9876
+2026-05-22T01:06:34.381+08:00  INFO 24364 --- [ragent-dingma-service] [           main] ocketMQMessageListenerContainerRegistrar : Register the listener to container, listenerBeanName:knowledgeDocumentChunkConsumer, containerBeanName:org.apache.rocketmq.spring.support.DefaultRocketMQListenerContainer_1
+2026-05-22T01:06:34.545+08:00  INFO 24364 --- [ragent-dingma-service] [           main] c.n.a.r.r.c.mcp.DefaultMcpToolRegistry   : MCP 工具注册跳过, 未发现任何工具执行器
+2026-05-22T01:06:34.545+08:00  INFO 24364 --- [ragent-dingma-service] [           main] c.n.a.r.r.c.mcp.DefaultMcpToolRegistry   : MCP 工具自动注册完成, 共注册 0 个工具
+2026-05-22T01:06:34.814+08:00  INFO 24364 --- [ragent-dingma-service] [           main] c.n.a.r.r.c.m.McpClientAutoConfiguration : 连接 MCP Server: name=default, url=http://localhost:9099
+2026-05-22T01:06:35.252+08:00  WARN 24364 --- [ragent-dingma-service] [onPool-worker-1] i.m.client.LifecycleInitializer          : Handling exception
+
+java.net.ConnectException: null
+	at java.net.http/jdk.internal.net.http.common.Utils.toConnectException(Utils.java:1047) ~[java.net.http:na]
+	at java.net.http/jdk.internal.net.http.PlainHttpConnection.connectAsync(PlainHttpConnection.java:198) ~[java.net.http:na]
+	at java.net.http/jdk.internal.net.http.PlainHttpConnection.checkRetryConnect(PlainHttpConnection.java:230) ~[java.net.http:na]
+	at java.net.http/jdk.internal.net.http.PlainHttpConnection.lambda$connectAsync$1(PlainHttpConnection.java:206) ~[java.net.http:na]
+	at java.base/java.util.concurrent.CompletableFuture.uniHandle(CompletableFuture.java:934) ~[na:na]
+	at java.base/java.util.concurrent.CompletableFuture$UniHandle.tryFire(CompletableFuture.java:911) ~[na:na]
+	at java.base/java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:510) ~[na:na]
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1773) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:833) ~[na:na]
+Caused by: java.nio.channels.ClosedChannelException: null
+	at java.base/sun.nio.ch.SocketChannelImpl.ensureOpen(SocketChannelImpl.java:195) ~[na:na]
+	at java.base/sun.nio.ch.SocketChannelImpl.beginConnect(SocketChannelImpl.java:760) ~[na:na]
+	at java.base/sun.nio.ch.SocketChannelImpl.connect(SocketChannelImpl.java:848) ~[na:na]
+	at java.net.http/jdk.internal.net.http.PlainHttpConnection.lambda$connectAsync$0(PlainHttpConnection.java:183) ~[java.net.http:na]
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:569) ~[na:na]
+	at java.net.http/jdk.internal.net.http.PlainHttpConnection.connectAsync(PlainHttpConnection.java:185) ~[java.net.http:na]
+	... 9 common frames omitted
+
+2026-05-22T01:06:35.255+08:00 ERROR 24364 --- [ragent-dingma-service] [           main] c.n.a.r.r.c.m.McpClientAutoConfiguration : 连接 MCP Server [default] 失败，跳过工具注册，reason=Client failed to initialize by explicit API call
+2026-05-22T01:06:35.600+08:00  INFO 24364 --- [ragent-dingma-service] [           main] ocketMQMessageListenerContainerRegistrar : Register the listener to container, listenerBeanName:messageFeedbackConsumer, containerBeanName:org.apache.rocketmq.spring.support.DefaultRocketMQListenerContainer_2
+2026-05-22T01:06:35.706+08:00  INFO 24364 --- [ragent-dingma-service] [           main] c.n.a.r.f.d.SnowflakeIdInitializer       : 分布式Snowflake初始化完成, workerId: 13, datacenterId: 2
+2026-05-22T01:06:35.961+08:00  INFO 24364 --- [ragent-dingma-service] [           main] m.e.s.MybatisPlusApplicationContextAware : Register ApplicationContext instances org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext@7b8233cd
+2026-05-22T01:06:36.156+08:00  INFO 24364 --- [ragent-dingma-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 9090 (http) with context path '/api/ragent'
+2026-05-22T01:06:37.903+08:00  INFO 24364 --- [ragent-dingma-service] [           main] a.r.s.s.DefaultRocketMQListenerContainer : running container: DefaultRocketMQListenerContainer{consumerGroup='knowledge-document-chunk_cg-dingma', namespace='', namespaceV2='', nameServer='common-rocketmq-dev.magestack.cn:9876', topic='knowledge-document-chunk_topic-dingma', consumeMode=CONCURRENTLY, selectorType=TAG, selectorExpression='*', messageModel=CLUSTERING', tlsEnable=false, instanceName=DEFAULT}
+2026-05-22T01:06:39.488+08:00  INFO 24364 --- [ragent-dingma-service] [           main] a.r.s.s.DefaultRocketMQListenerContainer : running container: DefaultRocketMQListenerContainer{consumerGroup='message-feedback_cg-dingma', namespace='', namespaceV2='', nameServer='common-rocketmq-dev.magestack.cn:9876', topic='message-feedback_topic-dingma', consumeMode=CONCURRENTLY, selectorType=TAG, selectorExpression='*', messageModel=CLUSTERING', tlsEnable=false, instanceName=DEFAULT}
+2026-05-22T01:06:39.504+08:00  INFO 24364 --- [ragent-dingma-service] [           main] c.nageoffer.ai.ragent.RagentApplication  : Started RagentApplication in 15.2 seconds (process running for 15.722)
+2026-05-22T01:06:39.581+08:00  INFO 24364 --- [ragent-dingma-service] [   scheduling-1] com.zaxxer.hikari.HikariDataSource       : RagentHikariPool - Starting...
+2026-05-22T01:06:39.693+08:00  INFO 24364 --- [ragent-dingma-service] [   scheduling-1] com.zaxxer.hikari.pool.HikariPool        : RagentHikariPool - Added connection org.postgresql.jdbc.PgConnection@69b12957
+2026-05-22T01:06:39.694+08:00  INFO 24364 --- [ragent-dingma-service] [   scheduling-1] com.zaxxer.hikari.HikariDataSource       : RagentHikariPool - Start completed.
+2026-05-22T01:06:43.508+08:00  INFO 24364 --- [ragent-dingma-service] [nio-9090-exec-1] o.a.c.c.C.[.[localhost].[/api/ragent]    : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-22T01:06:43.509+08:00  INFO 24364 --- [ragent-dingma-service] [nio-9090-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-22T01:06:43.510+08:00  INFO 24364 --- [ragent-dingma-service] [nio-9090-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-05-22T01:06:43.535+08:00  WARN 24364 --- [ragent-dingma-service] [nio-9090-exec-1] c.n.a.r.f.web.GlobalExceptionHandler     : [GET] http://localhost:9090/api/ragent/ [auth] not-login: 未能读取到有效 token
+2026-05-22T01:07:54.708+08:00 ERROR 24364 --- [ragent-dingma-service] [nio-9090-exec-3] c.n.a.r.f.m.p.RocketMQProducerAdapter    : [生产者] 文档分块 - 事务消息发送失败，topic: knowledge-document-chunk_topic-dingma, keys: 2037185399389949952
+
+org.springframework.messaging.MessagingException: send message Exception
+	at org.apache.rocketmq.spring.support.RocketMQUtil.convert(RocketMQUtil.java:91) ~[rocketmq-spring-boot-2.3.5.jar:2.3.5]
+	at org.apache.rocketmq.spring.core.RocketMQTemplate.sendMessageInTransaction(RocketMQTemplate.java:1188) ~[rocketmq-spring-boot-2.3.5.jar:2.3.5]
+	at com.nageoffer.ai.ragent.framework.mq.producer.RocketMQProducerAdapter.sendInTransaction(RocketMQProducerAdapter.java:82) ~[framework-0.0.1-SNAPSHOT.jar:na]
+	at com.nageoffer.ai.ragent.knowledge.service.impl.KnowledgeDocumentServiceImpl.startChunk(KnowledgeDocumentServiceImpl.java:163) ~[classes/:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[na:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[na:na]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568) ~[na:na]
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:360) ~[spring-aop-6.2.12.jar:6.2.12]
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:724) ~[spring-aop-6.2.12.jar:6.2.12]
+	at com.nageoffer.ai.ragent.knowledge.service.impl.KnowledgeDocumentServiceImpl$$SpringCGLIB$$0.startChunk(<generated>) ~[classes/:na]
+	at com.nageoffer.ai.ragent.knowledge.controller.KnowledgeDocumentController.startChunk(KnowledgeDocumentController.java:75) ~[classes/:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[na:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[na:na]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568) ~[na:na]
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:360) ~[spring-aop-6.2.12.jar:6.2.12]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:196) ~[spring-aop-6.2.12.jar:6.2.12]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:163) ~[spring-aop-6.2.12.jar:6.2.12]
+	at org.springframework.validation.beanvalidation.MethodValidationInterceptor.invoke(MethodValidationInterceptor.java:172) ~[spring-context-6.2.12.jar:6.2.12]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184) ~[spring-aop-6.2.12.jar:6.2.12]
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:728) ~[spring-aop-6.2.12.jar:6.2.12]
+	at com.nageoffer.ai.ragent.knowledge.controller.KnowledgeDocumentController$$SpringCGLIB$$0.startChunk(<generated>) ~[classes/:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[na:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[na:na]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568) ~[na:na]
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258) ~[spring-web-6.2.12.jar:6.2.12]
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:191) ~[spring-web-6.2.12.jar:6.2.12]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118) ~[spring-webmvc-6.2.12.jar:6.2.12]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:991) ~[spring-webmvc-6.2.12.jar:6.2.12]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:896) ~[spring-webmvc-6.2.12.jar:6.2.12]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87) ~[spring-webmvc-6.2.12.jar:6.2.12]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089) ~[spring-webmvc-6.2.12.jar:6.2.12]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979) ~[spring-webmvc-6.2.12.jar:6.2.12]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014) ~[spring-webmvc-6.2.12.jar:6.2.12]
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914) ~[spring-webmvc-6.2.12.jar:6.2.12]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:547) ~[jakarta.servlet-api-6.0.0.jar:6.0.0]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885) ~[spring-webmvc-6.2.12.jar:6.2.12]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:614) ~[jakarta.servlet-api-6.0.0.jar:6.0.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:193) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51) ~[tomcat-embed-websocket-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at com.nageoffer.ai.ragent.rag.config.Utf8ResponseFilter.doFilter(Utf8ResponseFilter.java:66) ~[classes/:na]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at cn.dev33.satoken.filter.SaFirewallCheckFilterForJakartaServlet.doFilter(SaFirewallCheckFilterForJakartaServlet.java:69) ~[sa-token-spring-boot3-starter-1.43.0.jar:na]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at cn.dev33.satoken.filter.SaTokenCorsFilterForJakartaServlet.doFilter(SaTokenCorsFilterForJakartaServlet.java:52) ~[sa-token-spring-boot3-starter-1.43.0.jar:na]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at cn.dev33.satoken.filter.SaTokenContextFilterForJakartaServlet.doFilter(SaTokenContextFilterForJakartaServlet.java:40) ~[sa-token-spring-boot3-starter-1.43.0.jar:na]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-6.2.12.jar:6.2.12]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.12.jar:6.2.12]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-6.2.12.jar:6.2.12]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.12.jar:6.2.12]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201) ~[spring-web-6.2.12.jar:6.2.12]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.12.jar:6.2.12]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at com.nageoffer.ai.ragent.knowledge.filter.UploadRateLimitFilter.doFilterInternal(UploadRateLimitFilter.java:57) ~[classes/:na]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.12.jar:6.2.12]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:88) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:342) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:399) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1774) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:973) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:491) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at java.base/java.lang.Thread.run(Thread.java:833) ~[na:na]
+Caused by: org.apache.rocketmq.client.exception.MQClientException: send message Exception
+For more information, please visit the url, https://rocketmq.apache.org/docs/bestPractice/06FAQ
+	at org.apache.rocketmq.client.impl.producer.DefaultMQProducerImpl.sendMessageInTransaction(DefaultMQProducerImpl.java:1444) ~[rocketmq-client-5.3.2.jar:5.3.2]
+	at org.apache.rocketmq.client.producer.TransactionMQProducer.sendMessageInTransaction(TransactionMQProducer.java:89) ~[rocketmq-client-5.3.2.jar:5.3.2]
+	at org.apache.rocketmq.spring.core.RocketMQTemplate.sendMessageInTransaction(RocketMQTemplate.java:1186) ~[rocketmq-spring-boot-2.3.5.jar:2.3.5]
+	... 87 common frames omitted
+Caused by: org.apache.rocketmq.remoting.exception.RemotingTooMuchRequestException: sendDefaultImpl call timeout
+	at org.apache.rocketmq.client.impl.producer.DefaultMQProducerImpl.sendDefaultImpl(DefaultMQProducerImpl.java:866) ~[rocketmq-client-5.3.2.jar:5.3.2]
+	at org.apache.rocketmq.client.impl.producer.DefaultMQProducerImpl.send(DefaultMQProducerImpl.java:1603) ~[rocketmq-client-5.3.2.jar:5.3.2]
+	at org.apache.rocketmq.client.impl.producer.DefaultMQProducerImpl.send(DefaultMQProducerImpl.java:1510) ~[rocketmq-client-5.3.2.jar:5.3.2]
+	at org.apache.rocketmq.client.impl.producer.DefaultMQProducerImpl.sendMessageInTransaction(DefaultMQProducerImpl.java:1442) ~[rocketmq-client-5.3.2.jar:5.3.2]
+	... 89 common frames omitted
+
+2026-05-22T01:07:54.711+08:00 ERROR 24364 --- [ragent-dingma-service] [nio-9090-exec-3] c.n.a.r.f.web.GlobalExceptionHandler     : [POST] http://localhost:9090/api/ragent/knowledge-base/docs/2037185399389949952/chunk 
+
+org.springframework.messaging.MessagingException: send message Exception
+	at org.apache.rocketmq.spring.support.RocketMQUtil.convert(RocketMQUtil.java:91) ~[rocketmq-spring-boot-2.3.5.jar:2.3.5]
+	at org.apache.rocketmq.spring.core.RocketMQTemplate.sendMessageInTransaction(RocketMQTemplate.java:1188) ~[rocketmq-spring-boot-2.3.5.jar:2.3.5]
+	at com.nageoffer.ai.ragent.framework.mq.producer.RocketMQProducerAdapter.sendInTransaction(RocketMQProducerAdapter.java:82) ~[framework-0.0.1-SNAPSHOT.jar:na]
+	at com.nageoffer.ai.ragent.knowledge.service.impl.KnowledgeDocumentServiceImpl.startChunk(KnowledgeDocumentServiceImpl.java:163) ~[classes/:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[na:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[na:na]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568) ~[na:na]
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:360) ~[spring-aop-6.2.12.jar:6.2.12]
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:724) ~[spring-aop-6.2.12.jar:6.2.12]
+	at com.nageoffer.ai.ragent.knowledge.service.impl.KnowledgeDocumentServiceImpl$$SpringCGLIB$$0.startChunk(<generated>) ~[classes/:na]
+	at com.nageoffer.ai.ragent.knowledge.controller.KnowledgeDocumentController.startChunk(KnowledgeDocumentController.java:75) ~[classes/:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[na:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[na:na]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568) ~[na:na]
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:360) ~[spring-aop-6.2.12.jar:6.2.12]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:196) ~[spring-aop-6.2.12.jar:6.2.12]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:163) ~[spring-aop-6.2.12.jar:6.2.12]
+	at org.springframework.validation.beanvalidation.MethodValidationInterceptor.invoke(MethodValidationInterceptor.java:172) ~[spring-context-6.2.12.jar:6.2.12]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184) ~[spring-aop-6.2.12.jar:6.2.12]
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:728) ~[spring-aop-6.2.12.jar:6.2.12]
+	at com.nageoffer.ai.ragent.knowledge.controller.KnowledgeDocumentController$$SpringCGLIB$$0.startChunk(<generated>) ~[classes/:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[na:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[na:na]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568) ~[na:na]
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258) ~[spring-web-6.2.12.jar:6.2.12]
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:191) ~[spring-web-6.2.12.jar:6.2.12]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118) ~[spring-webmvc-6.2.12.jar:6.2.12]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:991) ~[spring-webmvc-6.2.12.jar:6.2.12]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:896) ~[spring-webmvc-6.2.12.jar:6.2.12]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87) ~[spring-webmvc-6.2.12.jar:6.2.12]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089) ~[spring-webmvc-6.2.12.jar:6.2.12]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979) ~[spring-webmvc-6.2.12.jar:6.2.12]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014) ~[spring-webmvc-6.2.12.jar:6.2.12]
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914) ~[spring-webmvc-6.2.12.jar:6.2.12]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:547) ~[jakarta.servlet-api-6.0.0.jar:6.0.0]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885) ~[spring-webmvc-6.2.12.jar:6.2.12]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:614) ~[jakarta.servlet-api-6.0.0.jar:6.0.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:193) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51) ~[tomcat-embed-websocket-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at com.nageoffer.ai.ragent.rag.config.Utf8ResponseFilter.doFilter(Utf8ResponseFilter.java:66) ~[classes/:na]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at cn.dev33.satoken.filter.SaFirewallCheckFilterForJakartaServlet.doFilter(SaFirewallCheckFilterForJakartaServlet.java:69) ~[sa-token-spring-boot3-starter-1.43.0.jar:na]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at cn.dev33.satoken.filter.SaTokenCorsFilterForJakartaServlet.doFilter(SaTokenCorsFilterForJakartaServlet.java:52) ~[sa-token-spring-boot3-starter-1.43.0.jar:na]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at cn.dev33.satoken.filter.SaTokenContextFilterForJakartaServlet.doFilter(SaTokenContextFilterForJakartaServlet.java:40) ~[sa-token-spring-boot3-starter-1.43.0.jar:na]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-6.2.12.jar:6.2.12]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.12.jar:6.2.12]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-6.2.12.jar:6.2.12]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.12.jar:6.2.12]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201) ~[spring-web-6.2.12.jar:6.2.12]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.12.jar:6.2.12]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at com.nageoffer.ai.ragent.knowledge.filter.UploadRateLimitFilter.doFilterInternal(UploadRateLimitFilter.java:57) ~[classes/:na]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.12.jar:6.2.12]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:88) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:342) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:399) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1774) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:973) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:491) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at java.base/java.lang.Thread.run(Thread.java:833) ~[na:na]
+Caused by: org.apache.rocketmq.client.exception.MQClientException: send message Exception
+For more information, please visit the url, https://rocketmq.apache.org/docs/bestPractice/06FAQ
+	at org.apache.rocketmq.client.impl.producer.DefaultMQProducerImpl.sendMessageInTransaction(DefaultMQProducerImpl.java:1444) ~[rocketmq-client-5.3.2.jar:5.3.2]
+	at org.apache.rocketmq.client.producer.TransactionMQProducer.sendMessageInTransaction(TransactionMQProducer.java:89) ~[rocketmq-client-5.3.2.jar:5.3.2]
+	at org.apache.rocketmq.spring.core.RocketMQTemplate.sendMessageInTransaction(RocketMQTemplate.java:1186) ~[rocketmq-spring-boot-2.3.5.jar:2.3.5]
+	... 87 common frames omitted
+Caused by: org.apache.rocketmq.remoting.exception.RemotingTooMuchRequestException: sendDefaultImpl call timeout
+	at org.apache.rocketmq.client.impl.producer.DefaultMQProducerImpl.sendDefaultImpl(DefaultMQProducerImpl.java:866) ~[rocketmq-client-5.3.2.jar:5.3.2]
+	at org.apache.rocketmq.client.impl.producer.DefaultMQProducerImpl.send(DefaultMQProducerImpl.java:1603) ~[rocketmq-client-5.3.2.jar:5.3.2]
+	at org.apache.rocketmq.client.impl.producer.DefaultMQProducerImpl.send(DefaultMQProducerImpl.java:1510) ~[rocketmq-client-5.3.2.jar:5.3.2]
+	at org.apache.rocketmq.client.impl.producer.DefaultMQProducerImpl.sendMessageInTransaction(DefaultMQProducerImpl.java:1442) ~[rocketmq-client-5.3.2.jar:5.3.2]
+	... 89 common frames omitted
+
+2026-05-22T01:08:05.515+08:00  INFO 24364 --- [ragent-dingma-service] [nio-9090-exec-9] c.n.a.r.f.m.p.RocketMQProducerAdapter    : [生产者] 文档分块 - 事务消息发送结果: SEND_OK, 本地事务状态: COMMIT_MESSAGE, 消息ID: C0A808BB5F2C070DEA4E6C63E2A80001, Keys: 2037185399389949952
+2026-05-22T01:08:05.656+08:00  INFO 24364 --- [ragent-dingma-service] [unk_cg-dingma_1] n.a.r.k.m.KnowledgeDocumentChunkConsumer : [消费者] 开始消费文档分块任务，docId=2037185399389949952, keys=2037185399389949952
+2026-05-22T01:08:12.703+08:00  INFO 24364 --- [ragent-dingma-service] [unk_cg-dingma_1] c.n.a.r.r.c.vector.PgVectorStoreService  : 删除文档向量，collectionName=products, docId=2037185399389949952, deleted=0
+2026-05-22T01:08:12.750+08:00  INFO 24364 --- [ragent-dingma-service] [unk_cg-dingma_1] c.n.a.r.r.c.vector.PgVectorStoreService  : 批量写入向量到 PostgreSQL，collectionName=products, docId=2037185399389949952, count=9
+2026-05-22T01:08:25.550+08:00  INFO 24364 --- [ragent-dingma-service] [nio-9090-exec-2] c.n.a.r.f.m.p.RocketMQProducerAdapter    : [生产者] 文档分块 - 事务消息发送结果: SEND_OK, 本地事务状态: COMMIT_MESSAGE, 消息ID: C0A808BB5F2C070DEA4E6C64311C0002, Keys: 2057503585817628672
+2026-05-22T01:08:25.587+08:00  INFO 24364 --- [ragent-dingma-service] [unk_cg-dingma_2] n.a.r.k.m.KnowledgeDocumentChunkConsumer : [消费者] 开始消费文档分块任务，docId=2057503585817628672, keys=2057503585817628672
+2026-05-22T01:08:25.635+08:00  WARN 24364 --- [ragent-dingma-service] [unk_cg-dingma_2] c.n.a.r.i.model.ModelRoutingExecutor     : Embedding model failed, fallback to next. modelId=text-embedding-3-large, provider=aihubmix
+
+java.lang.IllegalStateException: aihubmix API密钥缺失
+	at com.nageoffer.ai.ragent.infra.http.HttpResponseHelper.requireApiKey(HttpResponseHelper.java:79) ~[infra-ai-0.0.1-SNAPSHOT.jar:na]
+	at com.nageoffer.ai.ragent.infra.embedding.AbstractOpenAIStyleEmbeddingClient.doEmbed(AbstractOpenAIStyleEmbeddingClient.java:118) ~[infra-ai-0.0.1-SNAPSHOT.jar:na]
+	at com.nageoffer.ai.ragent.infra.embedding.AbstractOpenAIStyleEmbeddingClient.embedBatch(AbstractOpenAIStyleEmbeddingClient.java:95) ~[infra-ai-0.0.1-SNAPSHOT.jar:na]
+	at com.nageoffer.ai.ragent.infra.embedding.RoutingEmbeddingService.lambda$embedBatch$3(RoutingEmbeddingService.java:94) ~[infra-ai-0.0.1-SNAPSHOT.jar:na]
+	at com.nageoffer.ai.ragent.infra.model.ModelRoutingExecutor.executeWithFallback(ModelRoutingExecutor.java:63) ~[infra-ai-0.0.1-SNAPSHOT.jar:na]
+	at com.nageoffer.ai.ragent.infra.embedding.RoutingEmbeddingService.embedBatch(RoutingEmbeddingService.java:90) ~[infra-ai-0.0.1-SNAPSHOT.jar:na]
+	at com.nageoffer.ai.ragent.core.chunk.ChunkEmbeddingService.embed(ChunkEmbeddingService.java:55) ~[classes/:na]
+	at com.nageoffer.ai.ragent.knowledge.service.impl.KnowledgeDocumentServiceImpl.runChunkProcess(KnowledgeDocumentServiceImpl.java:315) ~[classes/:na]
+	at com.nageoffer.ai.ragent.knowledge.service.impl.KnowledgeDocumentServiceImpl.runChunkTask(KnowledgeDocumentServiceImpl.java:226) ~[classes/:na]
+	at com.nageoffer.ai.ragent.knowledge.service.impl.KnowledgeDocumentServiceImpl.executeChunk(KnowledgeDocumentServiceImpl.java:196) ~[classes/:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[na:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[na:na]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568) ~[na:na]
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:360) ~[spring-aop-6.2.12.jar:6.2.12]
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:724) ~[spring-aop-6.2.12.jar:6.2.12]
+	at com.nageoffer.ai.ragent.knowledge.service.impl.KnowledgeDocumentServiceImpl$$SpringCGLIB$$0.executeChunk(<generated>) ~[classes/:na]
+	at com.nageoffer.ai.ragent.knowledge.mq.KnowledgeDocumentChunkConsumer.onMessage(KnowledgeDocumentChunkConsumer.java:54) ~[classes/:na]
+	at com.nageoffer.ai.ragent.knowledge.mq.KnowledgeDocumentChunkConsumer.onMessage(KnowledgeDocumentChunkConsumer.java:35) ~[classes/:na]
+	at org.apache.rocketmq.spring.support.DefaultRocketMQListenerContainer.handleMessage(DefaultRocketMQListenerContainer.java:474) ~[rocketmq-spring-boot-2.3.5.jar:2.3.5]
+	at org.apache.rocketmq.spring.support.DefaultRocketMQListenerContainer$DefaultMessageListenerConcurrently.consumeMessage(DefaultRocketMQListenerContainer.java:433) ~[rocketmq-spring-boot-2.3.5.jar:2.3.5]
+	at org.apache.rocketmq.client.impl.consumer.ConsumeMessageConcurrentlyService$ConsumeRequest.run(ConsumeMessageConcurrentlyService.java:411) ~[rocketmq-client-5.3.2.jar:5.3.2]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539) ~[na:na]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:833) ~[na:na]
+
+2026-05-22T01:08:25.635+08:00 ERROR 24364 --- [ragent-dingma-service] [unk_cg-dingma_2] n.a.r.k.s.i.KnowledgeDocumentServiceImpl : 文档分块任务执行失败：docId=2057503585817628672
+
+java.lang.RuntimeException: 文档内容提取或分块失败
+	at com.nageoffer.ai.ragent.knowledge.service.impl.KnowledgeDocumentServiceImpl.runChunkProcess(KnowledgeDocumentServiceImpl.java:320) ~[classes/:na]
+	at com.nageoffer.ai.ragent.knowledge.service.impl.KnowledgeDocumentServiceImpl.runChunkTask(KnowledgeDocumentServiceImpl.java:226) ~[classes/:na]
+	at com.nageoffer.ai.ragent.knowledge.service.impl.KnowledgeDocumentServiceImpl.executeChunk(KnowledgeDocumentServiceImpl.java:196) ~[classes/:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[na:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[na:na]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568) ~[na:na]
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:360) ~[spring-aop-6.2.12.jar:6.2.12]
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:724) ~[spring-aop-6.2.12.jar:6.2.12]
+	at com.nageoffer.ai.ragent.knowledge.service.impl.KnowledgeDocumentServiceImpl$$SpringCGLIB$$0.executeChunk(<generated>) ~[classes/:na]
+	at com.nageoffer.ai.ragent.knowledge.mq.KnowledgeDocumentChunkConsumer.onMessage(KnowledgeDocumentChunkConsumer.java:54) ~[classes/:na]
+	at com.nageoffer.ai.ragent.knowledge.mq.KnowledgeDocumentChunkConsumer.onMessage(KnowledgeDocumentChunkConsumer.java:35) ~[classes/:na]
+	at org.apache.rocketmq.spring.support.DefaultRocketMQListenerContainer.handleMessage(DefaultRocketMQListenerContainer.java:474) ~[rocketmq-spring-boot-2.3.5.jar:2.3.5]
+	at org.apache.rocketmq.spring.support.DefaultRocketMQListenerContainer$DefaultMessageListenerConcurrently.consumeMessage(DefaultRocketMQListenerContainer.java:433) ~[rocketmq-spring-boot-2.3.5.jar:2.3.5]
+	at org.apache.rocketmq.client.impl.consumer.ConsumeMessageConcurrentlyService$ConsumeRequest.run(ConsumeMessageConcurrentlyService.java:411) ~[rocketmq-client-5.3.2.jar:5.3.2]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539) ~[na:na]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:833) ~[na:na]
+Caused by: com.nageoffer.ai.ragent.framework.exception.RemoteException: All Embedding model candidates failed: aihubmix API密钥缺失
+	at com.nageoffer.ai.ragent.infra.model.ModelRoutingExecutor.executeWithFallback(ModelRoutingExecutor.java:74) ~[infra-ai-0.0.1-SNAPSHOT.jar:na]
+	at com.nageoffer.ai.ragent.infra.embedding.RoutingEmbeddingService.embedBatch(RoutingEmbeddingService.java:90) ~[infra-ai-0.0.1-SNAPSHOT.jar:na]
+	at com.nageoffer.ai.ragent.core.chunk.ChunkEmbeddingService.embed(ChunkEmbeddingService.java:55) ~[classes/:na]
+	at com.nageoffer.ai.ragent.knowledge.service.impl.KnowledgeDocumentServiceImpl.runChunkProcess(KnowledgeDocumentServiceImpl.java:315) ~[classes/:na]
+	... 19 common frames omitted
+Caused by: java.lang.IllegalStateException: aihubmix API密钥缺失
+	at com.nageoffer.ai.ragent.infra.http.HttpResponseHelper.requireApiKey(HttpResponseHelper.java:79) ~[infra-ai-0.0.1-SNAPSHOT.jar:na]
+	at com.nageoffer.ai.ragent.infra.embedding.AbstractOpenAIStyleEmbeddingClient.doEmbed(AbstractOpenAIStyleEmbeddingClient.java:118) ~[infra-ai-0.0.1-SNAPSHOT.jar:na]
+	at com.nageoffer.ai.ragent.infra.embedding.AbstractOpenAIStyleEmbeddingClient.embedBatch(AbstractOpenAIStyleEmbeddingClient.java:95) ~[infra-ai-0.0.1-SNAPSHOT.jar:na]
+	at com.nageoffer.ai.ragent.infra.embedding.RoutingEmbeddingService.lambda$embedBatch$3(RoutingEmbeddingService.java:94) ~[infra-ai-0.0.1-SNAPSHOT.jar:na]
+	at com.nageoffer.ai.ragent.infra.model.ModelRoutingExecutor.executeWithFallback(ModelRoutingExecutor.java:63) ~[infra-ai-0.0.1-SNAPSHOT.jar:na]
+	... 22 common frames omitted
+
+2026-05-22T01:13:19.908+08:00  INFO 24364 --- [ragent-dingma-service] [nio-9090-exec-8] c.n.a.r.f.m.p.RocketMQProducerAdapter    : [生产者] 文档分块 - 事务消息发送结果: SEND_OK, 本地事务状态: COMMIT_MESSAGE, 消息ID: C0A808BB5F2C070DEA4E6C68AEF30003, Keys: 2057503585817628672
+2026-05-22T01:13:19.948+08:00  INFO 24364 --- [ragent-dingma-service] [unk_cg-dingma_3] n.a.r.k.m.KnowledgeDocumentChunkConsumer : [消费者] 开始消费文档分块任务，docId=2057503585817628672, keys=2057503585817628672
+2026-05-22T01:13:19.975+08:00  WARN 24364 --- [ragent-dingma-service] [unk_cg-dingma_3] c.n.a.r.i.model.ModelRoutingExecutor     : Embedding model failed, fallback to next. modelId=text-embedding-3-large, provider=aihubmix
+
+java.lang.IllegalStateException: aihubmix API密钥缺失
+	at com.nageoffer.ai.ragent.infra.http.HttpResponseHelper.requireApiKey(HttpResponseHelper.java:79) ~[infra-ai-0.0.1-SNAPSHOT.jar:na]
+	at com.nageoffer.ai.ragent.infra.embedding.AbstractOpenAIStyleEmbeddingClient.doEmbed(AbstractOpenAIStyleEmbeddingClient.java:118) ~[infra-ai-0.0.1-SNAPSHOT.jar:na]
+	at com.nageoffer.ai.ragent.infra.embedding.AbstractOpenAIStyleEmbeddingClient.embedBatch(AbstractOpenAIStyleEmbeddingClient.java:95) ~[infra-ai-0.0.1-SNAPSHOT.jar:na]
+	at com.nageoffer.ai.ragent.infra.embedding.RoutingEmbeddingService.lambda$embedBatch$3(RoutingEmbeddingService.java:94) ~[infra-ai-0.0.1-SNAPSHOT.jar:na]
+	at com.nageoffer.ai.ragent.infra.model.ModelRoutingExecutor.executeWithFallback(ModelRoutingExecutor.java:63) ~[infra-ai-0.0.1-SNAPSHOT.jar:na]
+	at com.nageoffer.ai.ragent.infra.embedding.RoutingEmbeddingService.embedBatch(RoutingEmbeddingService.java:90) ~[infra-ai-0.0.1-SNAPSHOT.jar:na]
+	at com.nageoffer.ai.ragent.core.chunk.ChunkEmbeddingService.embed(ChunkEmbeddingService.java:55) ~[classes/:na]
+	at com.nageoffer.ai.ragent.knowledge.service.impl.KnowledgeDocumentServiceImpl.runChunkProcess(KnowledgeDocumentServiceImpl.java:315) ~[classes/:na]
+	at com.nageoffer.ai.ragent.knowledge.service.impl.KnowledgeDocumentServiceImpl.runChunkTask(KnowledgeDocumentServiceImpl.java:226) ~[classes/:na]
+	at com.nageoffer.ai.ragent.knowledge.service.impl.KnowledgeDocumentServiceImpl.executeChunk(KnowledgeDocumentServiceImpl.java:196) ~[classes/:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[na:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[na:na]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568) ~[na:na]
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:360) ~[spring-aop-6.2.12.jar:6.2.12]
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:724) ~[spring-aop-6.2.12.jar:6.2.12]
+	at com.nageoffer.ai.ragent.knowledge.service.impl.KnowledgeDocumentServiceImpl$$SpringCGLIB$$0.executeChunk(<generated>) ~[classes/:na]
+	at com.nageoffer.ai.ragent.knowledge.mq.KnowledgeDocumentChunkConsumer.onMessage(KnowledgeDocumentChunkConsumer.java:54) ~[classes/:na]
+	at com.nageoffer.ai.ragent.knowledge.mq.KnowledgeDocumentChunkConsumer.onMessage(KnowledgeDocumentChunkConsumer.java:35) ~[classes/:na]
+	at org.apache.rocketmq.spring.support.DefaultRocketMQListenerContainer.handleMessage(DefaultRocketMQListenerContainer.java:474) ~[rocketmq-spring-boot-2.3.5.jar:2.3.5]
+	at org.apache.rocketmq.spring.support.DefaultRocketMQListenerContainer$DefaultMessageListenerConcurrently.consumeMessage(DefaultRocketMQListenerContainer.java:433) ~[rocketmq-spring-boot-2.3.5.jar:2.3.5]
+	at org.apache.rocketmq.client.impl.consumer.ConsumeMessageConcurrentlyService$ConsumeRequest.run(ConsumeMessageConcurrentlyService.java:411) ~[rocketmq-client-5.3.2.jar:5.3.2]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539) ~[na:na]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:833) ~[na:na]
+
+2026-05-22T01:13:19.976+08:00 ERROR 24364 --- [ragent-dingma-service] [unk_cg-dingma_3] n.a.r.k.s.i.KnowledgeDocumentServiceImpl : 文档分块任务执行失败：docId=2057503585817628672
+
+java.lang.RuntimeException: 文档内容提取或分块失败
+	at com.nageoffer.ai.ragent.knowledge.service.impl.KnowledgeDocumentServiceImpl.runChunkProcess(KnowledgeDocumentServiceImpl.java:320) ~[classes/:na]
+	at com.nageoffer.ai.ragent.knowledge.service.impl.KnowledgeDocumentServiceImpl.runChunkTask(KnowledgeDocumentServiceImpl.java:226) ~[classes/:na]
+	at com.nageoffer.ai.ragent.knowledge.service.impl.KnowledgeDocumentServiceImpl.executeChunk(KnowledgeDocumentServiceImpl.java:196) ~[classes/:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[na:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[na:na]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568) ~[na:na]
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:360) ~[spring-aop-6.2.12.jar:6.2.12]
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:724) ~[spring-aop-6.2.12.jar:6.2.12]
+	at com.nageoffer.ai.ragent.knowledge.service.impl.KnowledgeDocumentServiceImpl$$SpringCGLIB$$0.executeChunk(<generated>) ~[classes/:na]
+	at com.nageoffer.ai.ragent.knowledge.mq.KnowledgeDocumentChunkConsumer.onMessage(KnowledgeDocumentChunkConsumer.java:54) ~[classes/:na]
+	at com.nageoffer.ai.ragent.knowledge.mq.KnowledgeDocumentChunkConsumer.onMessage(KnowledgeDocumentChunkConsumer.java:35) ~[classes/:na]
+	at org.apache.rocketmq.spring.support.DefaultRocketMQListenerContainer.handleMessage(DefaultRocketMQListenerContainer.java:474) ~[rocketmq-spring-boot-2.3.5.jar:2.3.5]
+	at org.apache.rocketmq.spring.support.DefaultRocketMQListenerContainer$DefaultMessageListenerConcurrently.consumeMessage(DefaultRocketMQListenerContainer.java:433) ~[rocketmq-spring-boot-2.3.5.jar:2.3.5]
+	at org.apache.rocketmq.client.impl.consumer.ConsumeMessageConcurrentlyService$ConsumeRequest.run(ConsumeMessageConcurrentlyService.java:411) ~[rocketmq-client-5.3.2.jar:5.3.2]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539) ~[na:na]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:833) ~[na:na]
+Caused by: com.nageoffer.ai.ragent.framework.exception.RemoteException: All Embedding model candidates failed: aihubmix API密钥缺失
+	at com.nageoffer.ai.ragent.infra.model.ModelRoutingExecutor.executeWithFallback(ModelRoutingExecutor.java:74) ~[infra-ai-0.0.1-SNAPSHOT.jar:na]
+	at com.nageoffer.ai.ragent.infra.embedding.RoutingEmbeddingService.embedBatch(RoutingEmbeddingService.java:90) ~[infra-ai-0.0.1-SNAPSHOT.jar:na]
+	at com.nageoffer.ai.ragent.core.chunk.ChunkEmbeddingService.embed(ChunkEmbeddingService.java:55) ~[classes/:na]
+	at com.nageoffer.ai.ragent.knowledge.service.impl.KnowledgeDocumentServiceImpl.runChunkProcess(KnowledgeDocumentServiceImpl.java:315) ~[classes/:na]
+	... 19 common frames omitted
+Caused by: java.lang.IllegalStateException: aihubmix API密钥缺失
+	at com.nageoffer.ai.ragent.infra.http.HttpResponseHelper.requireApiKey(HttpResponseHelper.java:79) ~[infra-ai-0.0.1-SNAPSHOT.jar:na]
+	at com.nageoffer.ai.ragent.infra.embedding.AbstractOpenAIStyleEmbeddingClient.doEmbed(AbstractOpenAIStyleEmbeddingClient.java:118) ~[infra-ai-0.0.1-SNAPSHOT.jar:na]
+	at com.nageoffer.ai.ragent.infra.embedding.AbstractOpenAIStyleEmbeddingClient.embedBatch(AbstractOpenAIStyleEmbeddingClient.java:95) ~[infra-ai-0.0.1-SNAPSHOT.jar:na]
+	at com.nageoffer.ai.ragent.infra.embedding.RoutingEmbeddingService.lambda$embedBatch$3(RoutingEmbeddingService.java:94) ~[infra-ai-0.0.1-SNAPSHOT.jar:na]
+	at com.nageoffer.ai.ragent.infra.model.ModelRoutingExecutor.executeWithFallback(ModelRoutingExecutor.java:63) ~[infra-ai-0.0.1-SNAPSHOT.jar:na]
+	... 22 common frames omitted
+
+2026-05-22T01:13:32.939+08:00  INFO 24364 --- [ragent-dingma-service] [nio-9090-exec-7] c.n.a.r.f.m.p.RocketMQProducerAdapter    : [生产者] 文档分块 - 事务消息发送结果: SEND_OK, 本地事务状态: COMMIT_MESSAGE, 消息ID: C0A808BB5F2C070DEA4E6C68E1CF0004, Keys: 2057503585817628672
+2026-05-22T01:13:32.977+08:00  INFO 24364 --- [ragent-dingma-service] [unk_cg-dingma_4] n.a.r.k.m.KnowledgeDocumentChunkConsumer : [消费者] 开始消费文档分块任务，docId=2057503585817628672, keys=2057503585817628672
+2026-05-22T01:13:33.013+08:00 ERROR 24364 --- [ragent-dingma-service] [unk_cg-dingma_4] n.a.r.k.s.i.KnowledgeDocumentServiceImpl : 文档分块任务执行失败：docId=2057503585817628672
+
+java.lang.RuntimeException: 文档内容提取或分块失败
+	at com.nageoffer.ai.ragent.knowledge.service.impl.KnowledgeDocumentServiceImpl.runChunkProcess(KnowledgeDocumentServiceImpl.java:320) ~[classes/:na]
+	at com.nageoffer.ai.ragent.knowledge.service.impl.KnowledgeDocumentServiceImpl.runChunkTask(KnowledgeDocumentServiceImpl.java:226) ~[classes/:na]
+	at com.nageoffer.ai.ragent.knowledge.service.impl.KnowledgeDocumentServiceImpl.executeChunk(KnowledgeDocumentServiceImpl.java:196) ~[classes/:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[na:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[na:na]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568) ~[na:na]
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:360) ~[spring-aop-6.2.12.jar:6.2.12]
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:724) ~[spring-aop-6.2.12.jar:6.2.12]
+	at com.nageoffer.ai.ragent.knowledge.service.impl.KnowledgeDocumentServiceImpl$$SpringCGLIB$$0.executeChunk(<generated>) ~[classes/:na]
+	at com.nageoffer.ai.ragent.knowledge.mq.KnowledgeDocumentChunkConsumer.onMessage(KnowledgeDocumentChunkConsumer.java:54) ~[classes/:na]
+	at com.nageoffer.ai.ragent.knowledge.mq.KnowledgeDocumentChunkConsumer.onMessage(KnowledgeDocumentChunkConsumer.java:35) ~[classes/:na]
+	at org.apache.rocketmq.spring.support.DefaultRocketMQListenerContainer.handleMessage(DefaultRocketMQListenerContainer.java:474) ~[rocketmq-spring-boot-2.3.5.jar:2.3.5]
+	at org.apache.rocketmq.spring.support.DefaultRocketMQListenerContainer$DefaultMessageListenerConcurrently.consumeMessage(DefaultRocketMQListenerContainer.java:433) ~[rocketmq-spring-boot-2.3.5.jar:2.3.5]
+	at org.apache.rocketmq.client.impl.consumer.ConsumeMessageConcurrentlyService$ConsumeRequest.run(ConsumeMessageConcurrentlyService.java:411) ~[rocketmq-client-5.3.2.jar:5.3.2]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539) ~[na:na]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:833) ~[na:na]
+Caused by: com.nageoffer.ai.ragent.framework.exception.RemoteException: Embedding 模型不可用: text-embedding-3-large
+	at com.nageoffer.ai.ragent.infra.embedding.RoutingEmbeddingService.lambda$resolveTarget$5(RoutingEmbeddingService.java:109) ~[infra-ai-0.0.1-SNAPSHOT.jar:na]
+	at java.base/java.util.Optional.orElseThrow(Optional.java:403) ~[na:na]
+	at com.nageoffer.ai.ragent.infra.embedding.RoutingEmbeddingService.resolveTarget(RoutingEmbeddingService.java:109) ~[infra-ai-0.0.1-SNAPSHOT.jar:na]
+	at com.nageoffer.ai.ragent.infra.embedding.RoutingEmbeddingService.embedBatch(RoutingEmbeddingService.java:92) ~[infra-ai-0.0.1-SNAPSHOT.jar:na]
+	at com.nageoffer.ai.ragent.core.chunk.ChunkEmbeddingService.embed(ChunkEmbeddingService.java:55) ~[classes/:na]
+	at com.nageoffer.ai.ragent.knowledge.service.impl.KnowledgeDocumentServiceImpl.runChunkProcess(KnowledgeDocumentServiceImpl.java:315) ~[classes/:na]
+	... 19 common frames omitted
+
+2026-05-22T01:13:45.255+08:00  INFO 24364 --- [ragent-dingma-service] [nio-9090-exec-9] c.n.a.r.f.m.p.RocketMQProducerAdapter    : [生产者] 文档分块 - 事务消息发送结果: SEND_OK, 本地事务状态: COMMIT_MESSAGE, 消息ID: C0A808BB5F2C070DEA4E6C6911F90005, Keys: 2057503349657341952
+2026-05-22T01:13:45.300+08:00  INFO 24364 --- [ragent-dingma-service] [unk_cg-dingma_5] n.a.r.k.m.KnowledgeDocumentChunkConsumer : [消费者] 开始消费文档分块任务，docId=2057503349657341952, keys=2057503349657341952
+2026-05-22T01:13:47.094+08:00  INFO 24364 --- [ragent-dingma-service] [nio-9090-exec-1] c.n.a.r.f.m.p.RocketMQProducerAdapter    : [生产者] 文档分块 - 事务消息发送结果: SEND_OK, 本地事务状态: COMMIT_MESSAGE, 消息ID: C0A808BB5F2C070DEA4E6C6919230006, Keys: 2057503061978419200
+2026-05-22T01:13:47.139+08:00  INFO 24364 --- [ragent-dingma-service] [unk_cg-dingma_6] n.a.r.k.m.KnowledgeDocumentChunkConsumer : [消费者] 开始消费文档分块任务，docId=2057503061978419200, keys=2057503061978419200
+2026-05-22T01:13:51.116+08:00  INFO 24364 --- [ragent-dingma-service] [unk_cg-dingma_6] c.n.a.r.r.c.vector.PgVectorStoreService  : 删除文档向量，collectionName=test, docId=2057503061978419200, deleted=0
+2026-05-22T01:13:51.131+08:00  INFO 24364 --- [ragent-dingma-service] [unk_cg-dingma_6] c.n.a.r.r.c.vector.PgVectorStoreService  : 批量写入向量到 PostgreSQL，collectionName=test, docId=2057503061978419200, count=6
+2026-05-22T01:13:58.306+08:00  INFO 24364 --- [ragent-dingma-service] [unk_cg-dingma_5] c.n.a.r.r.c.vector.PgVectorStoreService  : 删除文档向量，collectionName=test, docId=2057503349657341952, deleted=0
+2026-05-22T01:13:58.410+08:00  INFO 24364 --- [ragent-dingma-service] [unk_cg-dingma_5] c.n.a.r.r.c.vector.PgVectorStoreService  : 批量写入向量到 PostgreSQL，collectionName=test, docId=2057503349657341952, count=42
+2026-05-22T01:34:43.689+08:00  INFO 24364 --- [ragent-dingma-service] [unk_cg-dingma_7] n.a.r.k.m.KnowledgeDocumentChunkConsumer : [消费者] 开始消费文档分块任务，docId=2057421282286309376, keys=2057421282286309376
+2026-05-22T01:34:43.689+08:00  INFO 24364 --- [ragent-dingma-service] [unk_cg-dingma_8] n.a.r.k.m.KnowledgeDocumentChunkConsumer : [消费者] 开始消费文档分块任务，docId=2057421717621510144, keys=2057421717621510144
+2026-05-22T01:34:43.704+08:00  WARN 24364 --- [ragent-dingma-service] [unk_cg-dingma_7] n.a.r.k.s.i.KnowledgeDocumentServiceImpl : 文档不存在，跳过分块任务, docId=2057421282286309376
+2026-05-22T01:34:43.704+08:00  WARN 24364 --- [ragent-dingma-service] [unk_cg-dingma_8] n.a.r.k.s.i.KnowledgeDocumentServiceImpl : 文档不存在，跳过分块任务, docId=2057421717621510144
+2026-05-22T01:51:13.101+08:00  WARN 24364 --- [ragent-dingma-service] [ool:housekeeper] com.zaxxer.hikari.pool.HikariPool        : RagentHikariPool - Thread starvation or clock leap detected (housekeeper delta=6m3s272ms762?s).
+2026-05-22T02:23:08.279+08:00  INFO 24364 --- [ragent-dingma-service] [nk_cg-dingma_10] n.a.r.k.m.KnowledgeDocumentChunkConsumer : [消费者] 开始消费文档分块任务，docId=2057397264971927552, keys=2057397264971927552
+2026-05-22T02:23:08.279+08:00  INFO 24364 --- [ragent-dingma-service] [unk_cg-dingma_9] n.a.r.k.m.KnowledgeDocumentChunkConsumer : [消费者] 开始消费文档分块任务，docId=2057379799663423488, keys=2057379799663423488
+2026-05-22T02:23:08.281+08:00  WARN 24364 --- [ragent-dingma-service] [nk_cg-dingma_10] n.a.r.k.s.i.KnowledgeDocumentServiceImpl : 文档不存在，跳过分块任务, docId=2057397264971927552
+2026-05-22T02:23:08.282+08:00  WARN 24364 --- [ragent-dingma-service] [unk_cg-dingma_9] n.a.r.k.s.i.KnowledgeDocumentServiceImpl : 文档不存在，跳过分块任务, docId=2057379799663423488
