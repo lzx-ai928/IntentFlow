@@ -81,7 +81,9 @@
       "Bash(where psql *)",
       "Read(//c/Program Files/**)",
       "Read(//c/Program Files \\(x86\\)/**)",
-      "Bash(git remote *)"
+      "Bash(git remote *)",
+      "Bash(git stash *)",
+      "mcp__mcpServers__move_file"
     ]
   }
 }
