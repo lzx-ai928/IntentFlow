@@ -30,3 +30,43 @@
 ## 学习资料
 
 如果需要学习项目或者准备面试题，优先去看 `zzzmarkdown/` 目录下的笔记和文档。该目录包含源码分析笔记、面试要点整理等学习材料，回答学习相关问题时应首先参考该目录内容，再结合源码进行分析。
+
+## 知识图谱 & Dashboard
+
+项目已生成架构知识图谱（`.understand-anything/knowledge-graph.json`），可通过可视化 Dashboard 浏览项目架构、层级关系和学习路线。
+
+### 在新机器上安装和启动
+
+1. **安装 Claude Code CLI**（需要 Node.js >= 22）：
+   ```bash
+   npm install -g @anthropic-ai/claude-code
+   ```
+
+2. **安装 understand-anything 插件**：
+   ```bash
+   claude mcp add understand-anything -- npx -y @anthropic-ai/claude-code-mcp
+   ```
+   或在 Claude Code 中运行：
+   ```
+   /install-plugin understand-anything
+   ```
+
+3. **启动 Dashboard**：
+   在项目根目录下，进入 Claude Code 后运行：
+   ```
+   /understand
+   ```
+   插件会检测到已有的 `knowledge-graph.json`，直接启动 Dashboard 而不会重新分析。
+
+   也可以手动启动（需要先找到插件安装路径）：
+   ```bash
+   cd <插件路径>/packages/dashboard
+   GRAPH_DIR="<项目根目录>" npx vite --host
+   ```
+
+4. **打开浏览器**：访问终端输出的 Dashboard URL（含 token 参数）。
+
+### 更新知识图谱
+
+当代码有新提交后，在项目目录运行 `/understand --language zh` 即可增量更新图谱。
+运行 `/understand --review` 可对图谱做质量审查。
