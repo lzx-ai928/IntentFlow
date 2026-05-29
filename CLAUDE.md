@@ -1,5 +1,10 @@
 # Ragent AI 项目说明
 
+## Git 推送规则
+
+- 默认推送到 `gitee` 远程（lzx3531336816）：`git push gitee main`
+- 不要推送到 `origin`（github/nageoffer，没有权限）
+
 ## 学习目的
 
 这个项目是用于校招简历的项目，需要通过深入分析源码来发掘面试亮点，最终达到能在面试中聊出深度的程度。
